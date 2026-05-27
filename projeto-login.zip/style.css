@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* PALETA QUENTE E LUXUOSA: Degradê acetinado entre cremes quentes, bege mel e baunilha */
+    background: linear-gradient(to bottom, #f9f0d5, #ebd7a6, #f9f0d5);
+    overflow-x: hidden;
+    color: #5c4b24; /* Marrom-ouro denso substitui o cinza/preto para dar leitura perfeita */
+}
+
+/* FUNDO ANIMADO */
+.fundo {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.flor {
+    position: absolute;
+    opacity: 0.22; /* Ajustado para perfeita harmonia sobre o novo fundo aquecido */
+    filter: sepia(0.2) saturate(2) hue-rotate(10deg);
+    animation: flutuar 20s infinite ease-in-out;
+}
+
+.flor1 {
+    width: 350px;
+    top: -50px;
+    left: -100px;
+}
+
+.flor2 {
+    width: 300px;
+    bottom: -60px;
+    right: -80px;
+    animation-duration: 24s;
+}
+
+.flor3 {
+    width: 240px;
+    top: 40%;
+    left: 42%;
+    opacity: 0.15;
+    animation-duration: 28s;
+}
+
+@keyframes flutuar {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* HEADER INTENSAMENTE BANHADO */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(14px);
+    /* Sai o fendi cinzento, entra um Bege Champagne dourado translúcido */
+    background: rgba(239, 224, 188, 0.75);
+    border-bottom: 2px solid #e5b22d; /* Linha de ouro mais viva */
+    box-shadow: 0 5px 25px rgba(229, 178, 45, 0.25); /* Glow de fundo aquecido */
+    z-index: 999;
+}
+
+/* LOGO NO HEADER */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.logo-img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 6px;
+    /* CORRIGIDO BUG DE SINTAXE: Fundo em creme amanteigado denso */
+    background: rgba(244, 229, 194, 0.9); 
+    border: 1px solid #e5b22d;
+    box-shadow: 0 8px 25px rgba(229, 178, 45, 0.35);
+    transition: 0.4s;
+}
+
+.logo-img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 35px rgba(255, 219, 88, 0.7); /* Brilho solar expandido */
+}
+
+/* LOGO GRANDE NO HERO */
+.hero-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 28px;
+}
+
+.hero-logo img {
+    width: 190px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 10px;
+    background: rgba(244, 229, 194, 0.95); /* Corrigido bug de sintaxe */
+    border: 2px solid #e5b22d;
+    box-shadow: 0 10px 35px rgba(229, 178, 45, 0.4);
+    animation: flutuarLogo 5s ease-in-out infinite;
+}
+
+@keyframes flutuarLogo {
+    0% {
+        transform: translateY(0px);
+        box-shadow: 0 10px 35px rgba(229, 178, 45, 0.4);
+    }
+    50% {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 45px rgba(255, 219, 88, 0.8), 0 0 20px rgba(255, 242, 163, 0.5); /* Super brilho dourado e amarelo */
+    }
+    100% {
+        transform: translateY(0px);
+        box-shadow: 0 10px 35px rgba(229, 178, 45, 0.4);
+    }
+}
+
+/* LOGO AO LADO DO NOME */
+.logo-area {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slogan {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #bd8e1b; /* Ouro envelhecido nítido */
+    text-transform: uppercase;
+    margin-top: -4px;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #7d652d; /* Bronze dourado quente */
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e5b22d;
+    text-shadow: 0 0 10px rgba(255, 219, 88, 0.6); /* Brilho nos links */
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    /* Explosão solar dourada pura no fundo */
+    background: radial-gradient(circle, rgba(255, 219, 88, 0.5), rgba(229, 178, 45, 0.2), transparent 70%);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.hero-content {
+    max-width: 900px;
+    animation: fade 1.5s ease;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 120px;
+    letter-spacing: 10px;
+    color: #9c7314; /* Dourado escuro de alta legibilidade */
+    margin-bottom: 15px;
+    text-shadow: 0px 4px 15px rgba(255, 219, 88, 0.4);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2;
+    color: #6e592a; /* Tom quente derivado do mel */
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.botao {
+    margin-top: 45px;
+    padding: 16px 42px;
+    border: 2px solid #ffdb58;
+    border-radius: 50px;
+    /* Botão em ouro líquido cintilante */
+    background: linear-gradient(to right, #e5b22d, #fcd366);
+    color: #44330b; /* Sai o branco, entra texto escuro para contraste suave */
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 10px 30px rgba(229, 178, 45, 0.5);
+}
+
+.botao:hover {
+    transform: translateY(-5px);
+    background: linear-gradient(to right, #ffd966, #cf9915);
+    color: #2b1f04;
+    box-shadow: 0 15px 40px rgba(255, 219, 88, 0.8), 0 0 15px rgba(255, 242, 163, 0.5); /* Super glow no hover */
+}
+
+/* TITULOS */
+.titulo {
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 50px;
+}
+
+.titulo h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    color: #9c7314;
+    text-shadow: 0 2px 8px rgba(229, 178, 45, 0.2);
+}
+
+.linha-dourada {
+    width: 140px;
+    height: 4px; /* Ligeiramente mais espessa para realçar o brilho */
+    background: linear-gradient(to right, transparent, #e5b22d, #fff2a3, #e5b22d, transparent);
+    margin: 20px auto;
+    box-shadow: 0 0 8px rgba(255, 242, 163, 0.6);
+}
+
+/* CATEGORIAS */
+.categorias {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 80px;
+}
+
+.categorias a {
+    text-decoration: none;
+}
+
+.categoria {
+    padding: 12px 28px;
+    border-radius: 40px;
+    border: 2px solid #e5b22d;
+    /* Botões de categoria em creme baunilha aveludado */
+    background: #f4e5c2;
+    color: #9c7314;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(229, 178, 45, 0.2);
+}
+
+.categoria:hover {
+    background: linear-gradient(to right, #e5b22d, #ffd966);
+    color: #44330b; /* Sem texto branco, contraste perfeito com marrom-ouro */
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(255, 219, 88, 0.6);
+}
+
+/* PRODUTOS */
+section {
+    padding: 120px 90px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    margin-bottom: 90px;
+}
+
+.card {
+    /* Fundo do card em areia dourada quente */
+    background: rgba(239, 224, 188, 0.95);
+    border: 2px solid #ebd7a6;
+    border-radius: 35px;
+    overflow: hidden;
+    transition: 0.5s;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 35px rgba(92, 75, 36, 0.15);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border: 2px solid #e5b22d;
+    box-shadow: 0 25px 55px rgba(229, 178, 45, 0.45); /* Brilho ao redor do card no hover */
+}
+
+.card img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-bottom: 1px solid #ebd7a6;
+}
+
+.card:hover img {
+    border-bottom: 1px solid #e5b22d;
+}
+
+.card-content {
+    padding: 35px;
+}
+
+.card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    color: #9c7314;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.9;
+    color: #6e592a; 
+    font-size: 14px;
+}
+
+.divisor {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #e5b22d, transparent);
+    margin: 28px 0;
+}
+
+.valor {
+    font-size: 25px;
+    font-weight: 700;
+    color: #c98e14; /* Valor destacado em amarelo âmbar marcante */
+    text-shadow: 1px 1px 2px rgba(255, 245, 220, 0.6);
+}
+
+/* FOOTER MARAVILHOSAMENTE AQUECIDO */
+footer {
+    padding: 40px;
+    text-align: center;
+    color: #7d652d; 
+    border-top: 2px solid #e5b22d;
+    background: #ebd7a6; /* Tom aconchegante e dourado na base */
+    font-weight: 600;
+    box-shadow: inset 0 10px 20px rgba(229, 178, 45, 0.1);
+}
+
+/* RESPONSIVO */
+@media(max-width: 900px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    section {
+        padding: 100px 25px;
+    }
+}

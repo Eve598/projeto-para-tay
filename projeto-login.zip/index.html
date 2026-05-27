@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVONE • Elegância a Cada Fragrância</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="fundo">
+        <img class="flor flor1" src="img/logo.png.png" alt="Flor 1">
+        <img class="flor flor2" src="img/logo.png.png" alt="Flor 2">
+        <img class="flor flor3" src="img/logo.png.png" alt="Flor 3">
+    </div>
+
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png.png" class="logo-img" alt="IVONE Logo">
+            <div class="logo-area">
+                <div class="logo">IVONE</div>
+                <div class="slogan">Elegância a Cada Fragrância</div>
+                <br>
+            </div>
+        </div>
+        <nav>
+            <a href="#inicio">INÍCIO</a>
+            <a href="#perfumes">PRODUTOS</a>
+            <a href="#kits">KITS</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <br> <br> <br> <br> <br> <br> <br>
+            <h1>IVONE</h1>
+            <p>
+                Uma curadoria sublime de fragrâncias e cuidados refinados, concebidos para envolver a pele em uma atmosfera de opulência, delicadeza e sofisticação atemporal.
+            </p>
+            <a href="#perfumes">
+                <button class="botao">EXPLORAR COLEÇÃO</button>
+            </a>
+        </div>
+    </section>
+
+    <section>
+        <div class="categorias">
+            <a href="#perfumes"><div class="categoria">PERFUMES</div></a>
+            <a href="#cremes"><div class="categoria">CREMES</div></a>
+            <a href="#oleos"><div class="categoria">ÓLEOS</div></a>
+            <a href="#kits"><div class="categoria">KITS PREMIUM</div></a>
+        </div>
+
+        <div id="perfumes" class="titulo">
+            <h2>Perfumes Exclusivos</h2>
+            <div class="linha-dourada"></div>
+        </div>
+
+        <div class="produtos">
+            <div class="card" onclick="abrirPaginaProduto('Éclat Impérial','R$ 329,90','https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1974&auto=format&fit=crop','Uma composição etérea enriquecida por nuances florais raríssimas, notas de baunilha imperial e um toque sutil de âmbar dourado.')">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1974&auto=format&fit=crop" alt="Éclat Impérial">
+                <div class="card-content">
+                    <h3>Éclat Impérial</h3>
+                    <p>Uma alquimia etérea esculpida com notas florais raras, baunilha imperial e o calor magnético do âmbar dourado.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 329,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Velvet Gold','R$ 349,90','https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1974&auto=format&fit=crop','Fragrância imponente que entrelaça o veludo das madeiras nobres com o magnetismo do mel silvestre e especiarias finas.')">
+                <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?q=80&w=1974&auto=format&fit=crop" alt="Velvet Gold">
+                <div class="card-content">
+                    <h3>Velvet Gold</h3>
+                    <p>Uma essência suntuosa e marcante que envolve os sentidos com acordes de madeiras nobres e mel silvestre.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 349,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Lumière Divine','R$ 299,90','https:/images.unsplash.com/photo-1588405748880-12d1d2a59db9?q=80&w=1974&auto=format&fit=crop','Um sopro luminoso de flores brancas acetinadas, envolvido em um halo cintilante de notas cítricas e almíscar dourado.')">
+                <img src="img/perfume_2.png" alt="Lumière Divine">
+                <div class="card-content">
+                    <h3>Lumière Divine</h3>
+                    <p>O brilho do sol transformado em fragrância: um buquê floral radiante coroado por nuances cítricas e almíscar.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 299,90</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="linha-dourada"></div>
+
+        <div id="cremes" class="titulo">
+            <h2>Cremes Refinados</h2>
+            <div class="linha-dourada"></div>
+        </div>
+
+        <div class="produtos">
+            <div class="card" onclick="abrirPaginaProduto('Crème Élégance','R$ 179,90','https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1974&auto=format&fit=crop','Emulsão corporal nutritiva que funde manteigas nobres a um perfume floral suave, deixando um toque aveludado na pele.')">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1974&auto=format&fit=crop" alt="Crème Élégance">
+                <div class="card-content">
+                    <h3>Crème Élégance</h3>
+                    <p>Néctar ultra-nutritivo que derrete na pele, fundindo manteigas finas e um aroma floral que exala pura distinção.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 179,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Golden Silk','R$ 189,90','https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1974&auto=format&fit=crop','Hidratante sublime com micropartículas de brilho que refletem a luz, criando uma textura de seda e ouro sobre o corpo.')">
+                <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1974&auto=format&fit=crop" alt="Golden Silk">
+                <div class="card-content">
+                    <h3>Golden Silk</h3>
+                    <p>Uma experiência sensorial única que veste o corpo com toque de seda e micropartículas de puro brilho dourado.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 189,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Perle Luxe','R$ 209,90','https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1974&auto=format&fit=crop','Creme revitalizante infundido com extratos botânicos que promovem hidratação profunda e um brilho perolado sofisticado.')">
+                <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1974&auto=format&fit=crop" alt="Perle Luxe">
+                <div class="card-content">
+                    <h3>Perle Luxe</h3>
+                    <p>O auge do cuidado corporal: hidratação profunda unida a um reflexo perolado que ilumina a pele com suavidade.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 209,90</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="linha-dourada"></div>
+
+        <div id="oleos" class="titulo">
+            <h2>Óleos Luxuosos</h2>
+            <div class="linha-dourada"></div>
+        </div>
+
+        <div class="produtos">
+            <div class="card" onclick="abrirPaginaProduto('Jasmin Royale','R$ 189,90','https://images.unsplash.com/photo-1526947425960-945c6e72858f?q=80&w=1974&auto=format&fit=crop','Óleo corporal suntuoso extraído do jasmim oriental, ideal para acetinar a pele e perfumar com opulência.')">
+                <img src="https://images.unsplash.com/photo-1526947425960-945c6e72858f?q=80&w=1974&auto=format&fit=crop" alt="Jasmin Royale">
+                <div class="card-content">
+                    <h3>Jasmin Royale</h3>
+                    <p>Elixir luxuoso infundido com a nobreza do jasmim oriental, desenhado para acetinar a pele com perfume majestoso.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 189,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Or Essence','R$ 229,90','https://images.unsplash.com/photo-1601612628452-9e99ced43524?q=80&w=1974&auto=format&fit=crop','Óleo seco de rápida absorção com centelhas douradas, conferindo nutrição profunda e um efeito bronzeado luminoso e radiante.')">
+                <img src="https://images.unsplash.com/photo-1601612628452-9e99ced43524?q=80&w=1974&auto=format&fit=crop" alt="Or Essence">
+                <div class="card-content">
+                    <h3>Or Essence</h3>
+                    <p>Óleo seco sublime com partículas cintilantes que banham a pele em uma aura dourada e intensamente iluminada.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 229,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Pearl Oil','R$ 249,90','https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1974&auto=format&fit=crop','Fórmula nobre e acetinada que combina óleos essenciais raros com um refinado reflexo iridescente de madrepérola.')">
+                <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1974&auto=format&fit=crop" alt="Pearl Oil">
+                <div class="card-content">
+                    <h3>Pearl Oil</h3>
+                    <p>Uma união rara de óleos essenciais com o brilho hipnotizante da madrepérola, criando um véu de puro viço.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 249,90</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="linha-dourada"></div>
+
+        <div id="kits" class="titulo">
+            <h2>Kits Premium</h2>
+            <div class="linha-dourada"></div>
+        </div>
+
+        <div class="produtos">
+            <div class="card" onclick="abrirPaginaProduto('Collection Royale','R$ 549,90','https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=1974&auto=format&fit=crop','Um baú de experiências unindo nossa fragrância assinatura e itens de hidratação selecionados para rituais de puro requinte.')">
+                <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=1974&auto=format&fit=crop" alt="Collection Royale">
+                <div class="card-content">
+                    <h3>Collection Royale</h3>
+                    <p>A união perfeita da alta perfumaria e mimos corporais da maison IVONE, feita para presentear com distinção.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 549,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Golden Experience','R$ 599,90','https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1974&auto=format&fit=crop','O ápice do brilho e da sofisticação reunidos em um ritual completo de banho, hidratação e perfumação banhados a ouro.')">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1974&auto=format&fit=crop" alt="Golden Experience">
+                <div class="card-content">
+                    <h3>Golden Experience</h3>
+                    <p>Uma imersão olfativa e corporal absoluta, onde cada produto evoca o luxo cintilante dos palácios franceses.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 599,90</div>
+                </div>
+            </div>
+
+            <div class="card" onclick="abrirPaginaProduto('Maison Prestige','R$ 649,90','https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1974&auto=format&fit=crop','A mais exclusiva coleção de elixires e fragrâncias IVONE, criada sob medida para os apreciadores da alta cosmética europeia.')">
+                <img src="https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=1974&auto=format&fit=crop" alt="Maison Prestige">
+                <div class="card-content">
+                    <h3>Maison Prestige</h3>
+                    <p>Uma seleção lendária de itens raros e edições limitadas, desenvolvida especialmente para a alta realeza moderna.</p>
+                    <div class="divisor"></div>
+                    <div class="valor">R$ 649,90</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 IVONE • Elegância a Cada Fragrância
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
